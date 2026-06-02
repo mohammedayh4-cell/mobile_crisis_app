@@ -11,7 +11,7 @@ fullscreen = 0
 android.permissions = INTERNET,ACCESS_NETWORK_STATE
 android.api = 35
 android.minapi = 23
-android.archs = arm64-v8a, armeabi-v7a
+android.archs = arm64-v8a
 # ضع مفتاح NASA FIRMS هنا إن رغبت قبل البناء:
 # android.add_src = 
 # p4a.extra_args = --env NASA_FIRMS_API_KEY=YOUR_KEY
